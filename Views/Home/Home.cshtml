@@ -1,0 +1,217 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Home</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</head>
+<body>
+    @*HEADER*@
+    <header>
+        <div class="logo">
+            <a href="#">
+                <img src="https://cdn.freebiesupply.com/images/large/2x/amazon-logo-white.png" />
+            </a>
+
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search something" />
+            <button>Go</button>
+        </div>
+
+        <div class="tinh-nang">
+            <a href="#"><i class="fas fa-user"></i> Your Account</a>
+            <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+            <a href="#"><i class="fas fa-shopping-cart"></i> Cart</a>
+        </div>
+    </header>
+
+    @*Banner*@
+    <section class="banner">
+        <img src="https://m.media-amazon.com/images/I/619geyiQI5L._SX3000_.jpg" alt="Banner">
+    </section>
+
+    @*Danh mục sp*@
+    <section class="categories">
+        @*BOX 1*@
+        <div class="box">
+            <h3>Get your game on</h3>
+            <a href="#"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/Stores-Gaming/FinalGraphics/Fuji_Gaming_store_Dashboard_card_1x_EN._SY304_CB564799420_.jpg" alt="Gaming"></a>
+            <a href="#">Shop gaming</a>
+        </div>
+
+        @*BOX 2*@
+        <div class="box">
+            <h3>Shop Fashion for less</h3>
+            <div class="mini-grid">
+                <a href="#">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_2_x1._SY116_CB595261253_.jpg">
+                    <span>Dresses</span>
+                </a>
+                <a href="#">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_3_x1._SY116_CB595261253_.jpg">
+                    <span>Knits</span>
+                </a>
+                <a href="#">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_1_x1._SY116_CB595261253_.jpg">
+                    <span>Jackets</span>
+                </a>
+                <a href="#">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_4_x1._SY116_CB595261253_.jpg">
+                    <span>Jewelry</span>
+                </a>
+            </div>
+            <a href="#">See all deals</a>
+        </div>
+
+        @*BOX 3*@
+        <div class="box">
+            <h3>Shop for your home essentials</h3>
+            <a href="#"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/CleaningTool_1x._SY116_CB563137408_.jpg" alt="Home"></a>
+            <a href="#">Discover more</a>
+        </div>
+
+        @*BOX 4*@
+        <div class="box">
+            <h3>Refresh your space</h3>
+            <a href="#"><img src="https://images-na.ssl-images-amazon.com/images/G/01/launchpad/2023/Gateway/January/DesktopQuadCat_186x116_LP-HP_B08MYX5Q2W_01.23._SY116_CB619238939_.jpg" alt="Space"></a>
+            <a href="#">See more</a>
+        </div>
+
+        @*BOX 5*@
+        <div class="box">
+            <h3>Electronics under $50</h3>
+            <a href="#"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/PBDD25/DO25/DO_QuadCard/Fuji_Benefits_PV_1x._SY116_CB800630178_.jpg" alt="Electronics"></a>
+            <a href="#">Shop now</a>
+        </div>
+
+        @*BOX 6*@
+        <div class="box">
+            <h3>Top picks for your home</h3>
+            <div class="mini-grid">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/313wAT6Iy2L._SY160_.jpg" alt="Home item 1"><span>Cooker</span></a>
+
+                <a href="#"><img src="https://m.media-amazon.com/images/I/21W7-lndINL._SY75_.jpg" alt="Home item 2"><span>Coffee</span></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/21B-NkA9p-L._SY75_.jpg" alt="Home item 3"><span>Pots and Pans</span></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/217GQ1a2QzL._SY75_.jpg" alt="Home item 4"><span>Kettles</span></a>
+            </div>
+            <a href="#">See all</a>
+        </div>
+
+        @*BOX 7*@
+        <div class="box">
+            <h3>Shop smartwatches</h3>
+            <a href="#"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/Watches_1x._SY116_CB566164844_.jpg" alt="Watch"></a>
+            <a href="#">Shop now</a>
+        </div>
+
+        @*BOX 8*@
+        <div class="box">
+            <h3>Beauty & Personal Care</h3>
+            <div class="mini-grid">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/71AEbODrs9L._AC_UY327_FMwebp_QL65_.jpg" alt="Beauty 1"><span>Brush</span></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/61c5EovDcyL._AC_UY327_FMwebp_QL65_.jpg" alt="Beauty 2"><span>Collagen</span></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/61DAurbQboL._AC_UY327_FMwebp_QL65_.jpg" alt="Beauty 3"><span>Toner</span></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/61wQOdxsOxL._AC_UY327_FMwebp_QL65_.jpg" alt="Beauty 4"><span>Hair Sprayer</span></a>
+            </div>
+            <a href="#">Explore more</a>
+        </div>
+
+        <section class="related">
+            <div class="related-header">
+                <h3>Related items you've viewed</h3>
+
+            </div>
+
+            <div class="related-products">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/51YG9gfEXxL._AC_SY200_.jpg" alt="item1"></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/61ciknSL0lL._AC_SY200_.jpg" alt="item2"></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/71OPl1iOTBL._AC_SY200_.jpg" alt="item3"></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/81hdicO40nL._AC_SY200_.jpg" alt="item4"></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/51xBPIsjMqL._AC_SY200_.jpg" alt="item5"></a>
+                <a href="#"><img src="https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SY200_.jpg" alt="item6"></a>
+            </div>
+        </section>
+    </section>
+    @*Phần Footer*@
+    <footer class="footer">
+        <div class="footer-links">
+            <div class="footer-column">
+                <a href="#"><span>Amazon Music</span></a>
+                <a href="#"><span>Stream millions of songs</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Amazon Ads</span></a>
+                <a href="#"><span>Reach customers wherever they spend their time</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Amazon Business</span></a>
+                <a href="#"><span>Everything For Your Business</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>AmazonGlobal</span></a>
+                <a href="#"><span>Ship Orders Internationally</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Prime Video</span></a>
+                <a href="#"><span>Direct Video Distribution Made Easy</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Shopbop</span></a>
+                <a href="#"><span>Designer Fashion Brands</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Audible</span></a>
+                <a href="#"><span>Listen to Books & Original Audio Performances</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Goodreads</span></a>
+                <a href="#"><span>Book reviews & recommendations</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>IMDb</span></a>
+                <a href="#"><span>Movies, TV & Celebrities</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Ring</span></a>
+                <a href="#"><span>Smart Home Security Systems</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Zappos</span></a>
+                <a href="#"><span>Shoes & Clothing</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Blink</span></a>
+                <a href="#"><span>Smart Security for Every Home</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>Neighbors App</span></a>
+                <a href="#"><span>Real-Time Crime & Safety Alerts</span></a>
+            </div>
+            <div class="footer-column">
+                <a href="#"><span>PillPack</span></a>
+                <a href="#"><span>Pharmacy Simplified</span></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-links-bottom">
+                <a href="#"><span>Conditions of Use</span></a>
+                <a href="#"><span>Privacy Notice</span></a>
+                <a href="#"><span>Interest-Based Ads</span></a>
+            </div>
+            <p>© 1996–2025, Amazon.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+
